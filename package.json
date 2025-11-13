@@ -13,9 +13,9 @@
     "preview": "vite preview"
   },
   "author": {
-    "name": "Sanidhya Kumar Verma",
-    "email": "sanidhya.verma12345@gmail.com",
-    "url": "https://github.com/sanidhyy"
+    "name": "Smartty23",
+    "email": "abrahamche82@gmail.com",
+    "url": "https://github.com/Smartty23"
   },
   "description": "Modern UI/UX 3D Animated Gaming Website using React and GSAP",
   "keywords": [
@@ -47,12 +47,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sanidhyy/game-website.git"
+    "url": "https://github.com/Smartty23/game-website-main.git"
   },
-  "homepage": "https://github.com/sanidhyy/game-website#readme",
+  "homepage": "https://github.com/Smartty23/game-website-main#readme",
   "bugs": {
-    "url": "https://github.com/sanidhyy/game-website/issues",
-    "email": "sanidhya.verma12345@gmail.com"
+    "url": "https://github.com/Smartty23/game-website-main/issues",
+    "email": "abrahamche82@gmail.com"
   },
   "funding": [
     {
